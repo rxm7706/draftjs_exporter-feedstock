@@ -10,7 +10,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/draftjs_exporter-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/d/draftjs_exporter/draftjs_exporter-${{ version }}.tar.gz
   sha256: 557e2afb861f9447c8d503089ec140e45e1bbfb4acdce745e589291f117dac93
 
 build:
